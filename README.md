@@ -20,9 +20,8 @@ AWS service integration, and best practices used in real-world applications.
 
 
 
-##### **Architecture Diagram**
-
-###### !\[AWS E-Commerce Architecture](architecture.png)
+##### **Architecture Diagram** 
+ ![AWS E-Commerce Architecture](architecture.png)
 
 
 
